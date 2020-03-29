@@ -4,5 +4,5 @@ Check out the manual of the [Atom GitHub Package](https://flight-manual.atom.io/
 
 2. **How to visit other people's branches in Atom:**
 * install [git-plus](https://atom.io/packages/git-plus) in Atom
-* press ctrl+shift+p and select: “git plus checkout remote” 
+* press cmd(or ctrl)+shift+p and select: “git plus checkout remote” 
 * you should now be able to select all existing branches and add them to Atom

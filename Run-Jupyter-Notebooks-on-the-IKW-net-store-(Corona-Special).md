@@ -2,7 +2,7 @@
 
 ### Connect to IKW net store
 
-1 Create an ssh connection to the IKW with your login  
+1. Create an ssh connection to the IKW with your login  
 _e.g. ssh dguetlin@gate.ikw.uos.de_  
 `ssh <YOUR_UOS_LOGIN>@gate.ikw.uos.de`
 

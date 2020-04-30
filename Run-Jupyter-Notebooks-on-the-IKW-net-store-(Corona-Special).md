@@ -22,7 +22,7 @@ _or:_
 
 
 ### Access the IKW-based port from your computer 
-1. Open up a second command shell on your laptop  
+1. Open up a second command line on your laptop  
 (from the other one, your jupyter notebook should be executed via the IKW ssh)
 2. Give your laptop access to the IKW port  
 `ssh -N -f -L localhost:8888:localhost:8889 <YOUR_UOS_LOGIN>@gate.ikw.uos.de`

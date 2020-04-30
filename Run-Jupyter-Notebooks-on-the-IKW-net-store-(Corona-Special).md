@@ -46,6 +46,8 @@ _check your IKW ssh shell where you run the jupyter notebook, there's a statemen
 `http://localhost:8889/?token`=**`8b555caceefd2f1e55cf44e4c1a778e3216437509d436204`**  
 _you can copy everything after the `token=` and paste it in there to gain access_
 
+
+
 ***
 
 ### QUICKSTART: Access to Jupyter on the IKW store  

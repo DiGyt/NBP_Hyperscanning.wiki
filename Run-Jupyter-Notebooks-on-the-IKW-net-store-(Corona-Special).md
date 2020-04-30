@@ -57,10 +57,10 @@ _(Commands only)_
 `ssh <YOUR_UOS_LOGIN>@gate.ikw.uos.de`  
 `source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate`  
 `conda activate hyperscanning`  
-`cd /net/store/nbp/projects/hyperscanning/study_project`. 
+`cd /net/store/nbp/projects/hyperscanning/study_project`   
 `jupyter notebook --no-browser --port=8889`  
 
-2. In the second bash terminal 
+2. In the second bash terminal  
 `ssh -N -f -L localhost:8888:localhost:8889 <YOUR_UOS_LOGIN>@gate.ikw.uos.de`  
 
 3. In your internet browser  

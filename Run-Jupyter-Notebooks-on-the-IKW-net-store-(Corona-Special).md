@@ -2,9 +2,8 @@
 
 ### Connect to IKW net store
 
-1. Create an ssh connection to the IKW with your login  
-_e.g. ssh dguetlin@gate.ikw.uos.de_  
-`ssh <YOUR_UOS_LOGIN>@gate.ikw.uos.de`
+1. Create an ssh connection to the IKW computer "cippy11" with your UOS user login (_e.g. dguetlin@gate.ikw.uos.de_) and create a port so you can later access it via browser:
+`ssh -o ProxyCommand="ssh -W %h:%p <user>@gate.ikw.uos.de" <user>@cippy11 -L 8889:localhost:8889`
 
 2. Locate to the conda folder and initialize it  
 `source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate`
@@ -20,14 +19,7 @@ _or:_
 5. Open up a notebook port  
 `jupyter notebook --no-browser --port=8889`
 
-
-### Access the IKW-based port from your computer 
-1. Open up a second command line on your laptop  
-(from the other one, your jupyter notebook should be executed via the IKW ssh)
-2. Give your laptop access to the IKW port  
-`ssh -N -f -L localhost:8888:localhost:8889 <YOUR_UOS_LOGIN>@gate.ikw.uos.de`
-
-> **If you get the following error:**  
+> **If you (at some point) get the following error:**  
  _`# bind: Address already in use`_  
  _`# channel_setup_fwd_listener_tcpip: cannot listen to port: 8888`_  
  _`# Could not request local forwarding.`_  
@@ -35,6 +27,7 @@ _then type:_
 `lsof -ti:8888 | xargs kill -9`  
 _and repeat the previous command_
 
+# this error hasn't occurred for me so far and maybe we can remove it if continues to do so.
 
 ### Open up the Jupyter Notebook from your browser 
 1. Open Firefox, Chrome, Safari or whatever browser  
@@ -53,15 +46,12 @@ _you can copy everything after the `token=` and paste it in there to gain access
 ### QUICKSTART: Access to Jupyter on the IKW store  
 _(Commands only)_
 
-1. In the first bash terminal  
-`ssh <YOUR_UOS_LOGIN>@gate.ikw.uos.de`  
+1. In your bash terminal  
+`ssh -o ProxyCommand="ssh -W %h:%p <user>@gate.ikw.uos.de" <user>@cippy11 -L 8889:localhost:8889`  
 `source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate`  
 `conda activate hyperscanning`  
 `cd /net/store/nbp/projects/hyperscanning/study_project`   
 `jupyter notebook --no-browser --port=8889`  
 
-2. In the second bash terminal  
-`ssh -N -f -L localhost:8888:localhost:8889 <YOUR_UOS_LOGIN>@gate.ikw.uos.de`  
-
-3. In your internet browser  
+2. In your internet browser  
 `localhost:8888`

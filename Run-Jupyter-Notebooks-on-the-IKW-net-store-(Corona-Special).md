@@ -17,10 +17,14 @@ source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/min
 conda activate hyperscanning`
 ```
 
-4. Direct to the folder where you want to start your script  
-`cd /net/store/nbp/projects/hyperscanning/study_project`  
+4. Direct to the folder where you want to start your script
+```bash
+cd /net/store/nbp/projects/hyperscanning/study_project
+```
 _or:_  
-`cd /net/store/nbp/projects/hyperscanning`
+```bash
+cd /net/store/nbp/projects/hyperscanning
+```
 
 5. Open up a notebook port  
 ```bash

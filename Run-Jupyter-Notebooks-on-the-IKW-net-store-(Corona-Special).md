@@ -8,10 +8,14 @@ ssh -o ProxyCommand="ssh -W %h:%p <user>@gate.ikw.uos.de" <user>@cippy11 -L 8889
 ```
 
 2. Locate to the conda folder and initialize it  
-`source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate`
+```bash
+source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate`
+```
 
 3. Activate our shared hyperscanning environment  
-`conda activate hyperscanning`
+```bash
+conda activate hyperscanning`
+```
 
 4. Direct to the folder where you want to start your script  
 `cd /net/store/nbp/projects/hyperscanning/study_project`  
@@ -19,7 +23,9 @@ _or:_
 `cd /net/store/nbp/projects/hyperscanning`
 
 5. Open up a notebook port  
-`jupyter notebook --no-browser --port=8889`
+```bash
+jupyter notebook --no-browser --port=8889`
+```
 
 > **If you (at some point) get the following error:**  
  _`# bind: Address already in use`_  
@@ -29,7 +35,7 @@ _then type:_
 `lsof -ti:8888 | xargs kill -9`  
 _and repeat the previous command_
 
-# this error hasn't occurred for me so far and maybe we can remove it if continues to do so.
+> this error hasn't occurred for me so far and maybe we can remove it if continues to do so.
 
 ### Open up the Jupyter Notebook from your browser 
 1. Open Firefox, Chrome, Safari or whatever browser  
@@ -49,11 +55,14 @@ _you can copy everything after the `token=` and paste it in there to gain access
 _(Commands only)_
 
 1. In your bash terminal  
-`ssh -o ProxyCommand="ssh -W %h:%p <user>@gate.ikw.uos.de" <user>@cippy11 -L 8889:localhost:8889`  
-`source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate`  
-`conda activate hyperscanning`  
-`cd /net/store/nbp/projects/hyperscanning/study_project`   
-`jupyter notebook --no-browser --port=8889`  
+
+```bash
+ssh -o ProxyCommand="ssh -W %h:%p <user>@gate.ikw.uos.de" <user>@cippy11 -L 8889:localhost:8889
+source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate
+conda activate hyperscanning
+cd /net/store/nbp/projects/hyperscanning/study_project
+jupyter notebook --no-browser --port=8889
+```
 
 2. In your internet browser  
 `localhost:8888`

@@ -9,12 +9,12 @@ ssh -o ProxyCommand="ssh -W %h:%p <user>@gate.ikw.uos.de" <user>@cippy11 -L 8889
 
 2. Locate to the conda folder and initialize it  
 ```bash
-source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate`
+source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate
 ```
 
 3. Activate our shared hyperscanning environment  
 ```bash
-conda activate hyperscanning`
+conda activate hyperscanning
 ```
 
 4. Direct to the folder where you want to start your script
@@ -28,7 +28,7 @@ cd /net/store/nbp/projects/hyperscanning
 
 5. Open up a notebook port  
 ```bash
-jupyter notebook --no-browser --port=8889`
+jupyter notebook --no-browser --port=8889
 ```
 
 > **If you (at some point) get the following error:**  

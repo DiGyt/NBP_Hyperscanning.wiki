@@ -44,7 +44,7 @@ _and repeat the previous command_
 ### Open up the Jupyter Notebook from your browser 
 1. Open Firefox, Chrome, Safari or whatever browser  
 type the following into the browser window  
-`localhost:8888`
+`localhost:8889`
 
 > **If you're asked for a token in your browser:**    
 _check your IKW ssh shell where you run the jupyter notebook, there's a statement printed like:_  
@@ -69,4 +69,4 @@ jupyter notebook --no-browser --port=8889
 ```
 
 2. In your internet browser  
-`localhost:8888`
+`localhost:8889`

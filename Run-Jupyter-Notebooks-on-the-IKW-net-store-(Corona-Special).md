@@ -3,7 +3,9 @@
 ### Connect to IKW net store
 
 1. Create an ssh connection to the IKW computer "cippy11" with your UOS user login (_e.g. dguetlin@gate.ikw.uos.de_) and create a port so you can later access it via browser:
-`ssh -o ProxyCommand="ssh -W %h:%p <user>@gate.ikw.uos.de" <user>@cippy11 -L 8889:localhost:8889`
+```bash
+ssh -o ProxyCommand="ssh -W %h:%p <user>@gate.ikw.uos.de" <user>@cippy11 -L 8889:localhost:8889
+```
 
 2. Locate to the conda folder and initialize it  
 `source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate`

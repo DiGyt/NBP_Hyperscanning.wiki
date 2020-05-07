@@ -5,7 +5,7 @@
 1. Create an ssh connection to the IKW computer "cippy11" with your UOS user login (_username=dguetlin_) 
 and create a port so you can later access it via browser:
 ```bash
-username=uos_login
+username=<uos_login>
 ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" $username@cippy11
 ```
 
@@ -81,7 +81,7 @@ jupyter notebook --no-browser --port=8889
 
 2. In your second bash terminal
 ```bash
-username=uos_login
+username=<uos_login>
 ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" -N -f -L localhost:8888:localhost:8889 $username@cippy11
 ```
 

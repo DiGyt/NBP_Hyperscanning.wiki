@@ -2,9 +2,11 @@
 
 ### Connect to IKW net store
 
-1. Create an ssh connection to the IKW computer "cippy11" with your UOS user login (_e.g. dguetlin@gate.ikw.uos.de_) and create a port so you can later access it via browser:
+1. Create an ssh connection to the IKW computer "cippy11" with your UOS user login (_username=dguetlin_) 
+and create a port so you can later access it via browser:
 ```bash
-ssh -o ProxyCommand="ssh -W %h:%p <user>@gate.ikw.uos.de" <user>@cippy11
+username=uos_login
+ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" $username@cippy11
 ```
 
 2. Locate to the conda folder and initialize it  
@@ -37,7 +39,8 @@ jupyter notebook --no-browser --port=8889
 
 2. give your laptop access to the IKW port
 ```bash
-ssh -o ProxyCommand="ssh -W %h:%p <user>@gate.ikw.uos.de" -N -f -L localhost:8888:localhost:8889 <user>@cippy11
+username=uos_login
+ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" -N -f -L localhost:8888:localhost:8889 $username@cippy11
 ```
 
 > **If you (at some point) get the following error:**  
@@ -68,7 +71,7 @@ _(Commands only)_
 1. In your first bash terminal  
 
 ```bash
-username=<your_uos_login>
+username=uos_login
 ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" $username@cippy11
 source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate
 conda activate hyperscanning
@@ -78,7 +81,7 @@ jupyter notebook --no-browser --port=8889
 
 2. In your second bash terminal
 ```bash
-username=<your_uos_login>
+username=uos_login
 ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" -N -f -L localhost:8888:localhost:8889 $username@cippy11
 ```
 

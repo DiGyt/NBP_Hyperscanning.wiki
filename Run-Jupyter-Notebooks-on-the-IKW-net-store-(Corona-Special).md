@@ -68,7 +68,8 @@ _(Commands only)_
 1. In your first bash terminal  
 
 ```bash
-ssh -o ProxyCommand="ssh -W %h:%p <user>@gate.ikw.uos.de" <user>@cippy11
+username=<your_uos_login>
+ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" $username@cippy11
 source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate
 conda activate hyperscanning
 cd /net/store/nbp/projects/hyperscanning/study_project
@@ -77,7 +78,8 @@ jupyter notebook --no-browser --port=8889
 
 2. In your second bash terminal
 ```bash
-ssh -o ProxyCommand="ssh -W %h:%p <user>@gate.ikw.uos.de" -N -f -L localhost:8888:localhost:8889 <user>@cippy11
+username=<your_uos_login>
+ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" -N -f -L localhost:8888:localhost:8889 $username@cippy11
 ```
 
 2. In your internet browser  

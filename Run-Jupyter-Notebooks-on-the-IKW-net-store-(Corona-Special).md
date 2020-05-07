@@ -39,7 +39,7 @@ jupyter notebook --no-browser --port=8889
 
 2. give your laptop access to the IKW port
 ```bash
-username=uos_login
+username=<uos_login>
 ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" -N -f -L localhost:8888:localhost:8889 $username@cippy11
 ```
 
@@ -71,7 +71,7 @@ _(Commands only)_
 1. In your first bash terminal  
 
 ```bash
-username=uos_login
+username=<uos_login>
 ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" $username@cippy11
 source /net/store/nbp/projects/hyperscanning/study_project/programming_tools/miniconda3/bin/activate
 conda activate hyperscanning

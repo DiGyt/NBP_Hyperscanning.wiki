@@ -8,6 +8,10 @@ and create a port so you can later access it via browser:
 username=<uos_login>
 ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" $username@cippy11
 ```
+> **If you get an error looking like this, just type "yes":**  
+_The authenticity of host 'cippy11 (<no hostip for proxy command>)' can't be established.
+ECDSA key fingerprint is XXXXXX.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? Host key verification failed._
 
 2. Locate to the conda folder and initialize it  
 ```bash

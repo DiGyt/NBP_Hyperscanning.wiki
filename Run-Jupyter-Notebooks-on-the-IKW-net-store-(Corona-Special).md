@@ -87,7 +87,7 @@ jupyter notebook --no-browser --port=8889
 ```bash
 username=<uos_login>
 ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" -N -f -L localhost:8888:localhost:8889 $username@cippy11
-
+ 
 ```
 
 2. In your internet browser  

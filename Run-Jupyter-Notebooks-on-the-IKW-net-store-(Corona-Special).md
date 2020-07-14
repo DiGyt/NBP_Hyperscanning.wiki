@@ -1,6 +1,11 @@
 ## How to run Jupyter Notebooks on the IKW net store (Corona Special
 
-### Connect to IKW net store
+Follow these three steps to get acess to a jupyter notebook run from an IKW computer without needing to 
+install anything on your computer.
+After you've done this once, you can use the quickstart at the bottom of the page (where only the commands
+are listed).
+
+### Step 1: Connect to IKW net store
 
 1. Create an ssh connection to the IKW computer "cippy11" with your UOS user login (e.g. _username=dguetlin_) 
 and create a port so you can later access it via browser:
@@ -37,7 +42,7 @@ cd /net/store/nbp/projects/hyperscanning
 jupyter notebook --no-browser --port=8889
 ```
 
-### Get access to the ikw port from your local computer
+### Step 2: Get access to the ikw port from your local computer
 
 1. open up a second command shell on your laptop (from the other one, your jupyter notebook should be executed via the IKW ssh)
 
@@ -55,7 +60,7 @@ _then type:_
 `lsof -ti:8888 | xargs kill -9`  
 _and repeat the previous command_
 
-### Open up the Jupyter Notebook from your browser 
+### Step 3: Open up the Jupyter Notebook from your browser 
 1. Open Firefox, Chrome, Safari or whatever browser  
 type the following into the browser window  
 `localhost:8888`
@@ -90,5 +95,5 @@ ssh -o ProxyCommand="ssh -W %h:%p $username@gate.ikw.uos.de" -N -f -L localhost:
  
 ```
 
-2. In your internet browser  
+3. In your internet browser  
 `localhost:8888`

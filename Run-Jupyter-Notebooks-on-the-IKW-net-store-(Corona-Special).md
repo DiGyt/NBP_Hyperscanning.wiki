@@ -7,6 +7,8 @@ are listed).
 
 ### Step 1: Connect to IKW net store
 
+(other NBP computer to work on: Helike)
+
 1. Create an ssh connection to the IKW computer "cippy11" with your UOS user login (e.g. _username=dguetlin_) 
 and create a port so you can later access it via browser:
 ```bash
